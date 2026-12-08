@@ -1,0 +1,16 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/willfields/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+[[Exousia/System and Actors/Fundamentals/Willfields\|Willfields]] are the passive spatial extension of a [[Exousia/System and Actors/Volites/Volite\|Volite]]’s Will into the surrounding environment.
+They define the [[Exousia/System and Actors/Volites/Volite\|Volite's]] zone of influence, within which their [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] becomes more stable, responsive, and dominant. While always present once developed, a [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] can be actively shaped and reinforced through [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]].
+
+By default a [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] is only the range of the [[Exousia/System and Actors/Volites/Volite\|Volite]]'s [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]]. It exerts no pressure, and [[Exousia/System and Actors/Fundamentals/Willfields\|Willfields]] overlap freely without interfering.
+
+However, A [[Exousia/System and Actors/Volites/Volite\|Volite]] can reinforce their [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] to establish dominance over the local space. Within the overlap their [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] is more stable, and the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] of weaker [[Exousia/System and Actors/Volites/Volite\|Volites]] is suppressed or destabilised. Two invoked [[Exousia/System and Actors/Fundamentals/Willfields\|Willfields]] contest each other directly: the stronger or more coherent one prevails, though skill, technique, and alignment still matter. An invoked [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] strengthens and contests [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]]. It does not rewrite the rules of the space, which is exclusive to [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwills]].
+
+If left unshaped, a [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] naturally forms as a sphere centred on the [[Exousia/System and Actors/Volites/Volite\|Volite]], with its radius determined by their capacity for [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]]. Skilled [[Exousia/System and Actors/Volites/Volite\|Volites]] can rapidly alter this shape by compressing, extending, or fragmenting it to suit their needs.
+
+For example, a [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] can be stretched into narrow extensions to greatly increase effective range, or divided into rotating segments to maintain wide coverage without sacrificing reach.
+
+As you progress as a [[Exousia/System and Actors/Volites/Volite\|Volite]] the structure and behaviour of your [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] reflect the coherence of the your [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]], making its control both a technical and philosophical discipline.

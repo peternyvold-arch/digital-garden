@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/introduction-to-the-7-weapons/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/Introduction to the 7 Weapons\|The 7 Weapons]] are the seven strongest [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefacts]] in history. Their origin being [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]]. They uniquely came from mortals approaching [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] and attempting to bind it into a useable form during [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]], a catastrophic event caused by [[Characters/Astorans/Oidinger\|Oidingers]] collapse also known as [[History/The Ages/The 2nd Age/The First Folly\|The First Folly]].

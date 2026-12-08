@@ -1,0 +1,7 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-sword-of-eternity/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Sword of Eternity\|The Sword of Eternity]] was created by [[Characters/Kovians/Zadrathi/Kovians/Verith Kovia\|Verith Kovia]] during [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]]. This sword was what elevated him to a godlike level. Wielding this and the power of being the second [[Cosmetology/Daikaou/Mortal Races/Zadrathi\|Zadrathi]] gave him strength exceeding even his [[Characters/Kovians/Zadrathi/Kovians/Horace Kovia\|father]] though they've never gone toe to toe. The sword can cut through [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wields]]
+
+It's also the sharpest and most durable weapon in [[Cosmetology/Daikaou/Daikaou\|Daikaou]]. The sword has a slightly jagged edge and it's said that [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] waits just around the corner of whoever wields it. [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Sword of Eternity\|The Sword of Eternity]] has the nickname The Parasite Blade, which comes from it's ability to reduce the flesh of most beings it touches to ash like a parasite sucking all the life out of the victim.
