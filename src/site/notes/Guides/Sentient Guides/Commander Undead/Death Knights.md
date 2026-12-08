@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/guides/sentient-guides/commander-undead/death-knights/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-Commonly perceived as the strongest [[Guides/Non-Sentient Guides/Undead\|Undead]] alongside [[Guides/Sentient Guides/Commander Undead/Liches\|Liches]]. [[Guides/Sentient Guides/Commander Undead/Death Knights\|Death Knights]] are the epitome of [[Guides/Non-Sentient Guides/Undead\|Undead]]. They were first seen after the rise of [[History/The Ages/The 2nd Age/The First Denier of Ending\|The First Denier of Ending]] and have been his champions ever since. Each and every [[Guides/Sentient Guides/Commander Undead/Death Knights\|Death Knight]] is capable of defeating entire battalions of soldiers using a combination of ruthless melee skills with their runic blades and dark [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] that can destroy and drain the life of the opponent.
-![Pasted image 20251106134925.png](/img/user/WIP/Vault/Pasted%20image%2020251106134925.png)

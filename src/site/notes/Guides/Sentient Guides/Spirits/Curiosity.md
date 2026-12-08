@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/guides/sentient-guides/spirits/curiosity/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-Across the countries and cultures of [[Cosmetology/Daikaou/Daikaou\|Daikaou]] one story is echoed no matter where you are. It's about a mysterious being sometimes a benefactor sometimes the devil himself in disguise. He appears out of mist or fog and seems to know everything about you. Though many consider him nothing but an old folktale he is quite real, whilst not usually able to interact with [[Cosmetology/Daikaou/Daikaou\|Daikaou]] his influence can still be felt. When he appears before the heroes of story it is no coincidence, for this is the same as reality. He will appear cloaked in mist no skin visible hovering above the ground and he will speak with a voice old as time and vibrant as spring flowers. He will see you, for he has been watching, from your first steps to now he has been watching. If you were ever to see him consider yourself blessed or cursed, there's no in between for the ones observed by the watcher in the mist are surely destined for something extraordinary.
-![Pasted image 20251025153918.png](/img/user/WIP/Vault/Pasted%20image%2020251025153918.png)

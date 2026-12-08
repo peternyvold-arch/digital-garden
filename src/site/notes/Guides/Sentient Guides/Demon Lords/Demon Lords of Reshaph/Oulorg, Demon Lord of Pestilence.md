@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/guides/sentient-guides/demon-lords/demon-lords-of-reshaph/oulorg-demon-lord-of-pestilence/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-The leader of the largest cult dedicated to [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] before [[History/The Ages/The 5th Age/Mid 5th Age/The Extermination\|The Extermination]], he amassed an extremely large following and was known as the plague messiah. After the collapse of his cult during [[History/The Ages/The 5th Age/Mid 5th Age/The Extermination\|The Extermination]] he led one last charge towards [[Countries/Karthokia/Cities in Karthokia/Cresensio\|Cresensio]]. Though he was repelled his influence seemed to make it into their renowned academy. Before his untimely death at the hands of [[Characters/Karthokians/From The Academy/Enron Zircal\|Enron Zircal]]l he was saved by [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] himself plucked from the mortal realm to serve as a [[Guides/Sentient Guides/Demon Lords/Demon Lords\|Demon Lord]].
-![Pasted image 20251009191728.png](/img/user/WIP/Vault/Pasted%20image%2020251009191728.png)

@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/guides/ancient-guides/arch-demons/arch-demons-of-carodele/evelyn-arch-demon-of-pleasure/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-[[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Evelyn, Arch-Demon of Pleasure\|Evelyn]] is one half of what was once a twin pair of [[Guides/Ancient Guides/Arch-Angels/Arch-Angels\|arch-angels]], [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Evelyn, Arch-Demon of Pleasure\|Evelyn]] was enraptured by [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]] and after hundreds of years completely turned into what we know [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Evelyn, Arch-Demon of Pleasure\|Evelyn]] as today. [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Evelyn, Arch-Demon of Pleasure\|Evelyn]] craves pleasure in all kinds not caring about anything not related to it. Any deed must be committed to further or achieve pleasure. She's often found in the mortal realms spreading the corrupting touch of [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]] day of day while achieving as much pleasure for herself as possible.
-![Pasted image 20251009170318.png](/img/user/WIP/Vault/Pasted%20image%2020251009170318.png)
