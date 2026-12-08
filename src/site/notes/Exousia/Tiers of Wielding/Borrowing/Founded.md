@@ -1,0 +1,12 @@
+---
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/founded/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+The fourth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]
+As a [[Exousia/Tiers of Wielding/Borrowing/Founded\|Founded]], you become a stabilizing force. You're capable of leading operations and shaping others. Here you've solidified your Will into your [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]]. If your [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] fractures, so too does your power. An [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] does not immediately grant overwhelming strength, but it transforms everything beneath it. [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] becomes smoother, faster, and more precise. Visualization ceases to be effortful and approaches [[Exousia/System and Actors/Volites/Intuition\|Intuition]].
+
+Your [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] at this stage is remarkable. Your philosophical backbone and refined skills put you at an advantage when faced against fellow [[Exousia/System and Actors/Volites/Volite\|Volites]]. 
+
+Progressing through the four orders as a [[Exousia/Tiers of Wielding/Borrowing/Founded\|Founded]] means holding on to what defines you while preparing to harness what is outside you, aiming for the major accomplishment of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]]. It continues the spiritual and philosophical approach of a [[Exousia/Tiers of Wielding/Borrowing/Contracted\|Contracted]] but with a large level of mechanical focus and practice, which is necessary for reaching the major accomplishment.
+
+**Culmination**: [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]]. You move from borrowing power to slowly asserting it. You must form a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Guides/Semi-Sentient Guides/Semi-Sentient Guides\|Semi-Sentient]] or above to achieve [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]], but if you succeed then you become a [[Exousia/Tiers of Wielding/Dividing/Manifested\|Manifested]].

@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-5th-age/late-5th-age/the-siege-of-henron/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"1240-01-01","aat-event-end-date":"1243-01-01","fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251005201432.png]]"],"fc-display-name":"EventName"}}
+---
+
+The City-State of [[Countries/Vryce/Cities in Vryce/Henron\|Henron]] was put under a prolonged siege as the leader of the Anti-unification movement in [[Countries/Vryce/Overview of Vryce\|Vryce]]. It ended with the city being burnt to the ground in what's known as The Torching, an event that also ended [[History/The Ages/The 5th Age/Late 5th Age/Formation of Vryce - The start of the Vrycian Unification Wars\|the Unification Wars]] as a whole.

@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-4th-age/arcturus-awakens/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-703-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251009224548.png]]"],"fc-display-name":"EventName"}}
+---
+
+The day when [[Guides/Ancient Guides/Elder Dragons/Arcturus\|Arcturus]] and the other [[Guides/Ancient Guides/Elder Dragons/Elder Dragons\|Elder Dragons]] awoke after [[History/The Ages/The 1st Age/The Ur War\|The Ur War]]. During this [[Guides/Ancient Guides/Elder Dragons/Arcturus\|Arcturus]] sees his authority challenged for the first time and realises he can't fully control all [[Guides/Sentient Guides/Dragons\|Dragons]] any longer. Seeing the devastation they cause over the next centuries and in an attempt to recover his lost authority he later initiates [[History/The Ages/The 5th Age/Early 5th Age/The Draconic Imprisonment\|The Draconic Imprisonment]]

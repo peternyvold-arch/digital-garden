@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-shifting-sword/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+Crafted by a man standing right where the 2nd [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]] breached [[Cosmetology/Daikaou/Daikaou\|Daikaou]]. He was thus right in the epicentre of [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]].  The [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] can split into up to 100 pieces, every piece able to fly independently.  When you fully master the weapon it's said to be able to shift in and out of reality passing through barriers and shield like they didn't exist. Some also theorise it might have even more forms than just the 100 pieces and in 1 piece. The weapon was wielded by a long line of [[Cosmetology/Daikaou/Mortal Races/Zadrathi\|Zadrathi]] after they killed the original creator, eventually it ended up in the hands of [[Guides/Ancient Guides/Gods/Asriel, God of Memory\|Asriel, God of Memory]].

@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/unique-worldwills/another-day/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+The Unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] of [[Characters/Karthokians/From The Academy/Enron Zircal\|Enron Zircal]]. Within this [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] the Concept of Coherence is fully unleashed. As a consequence, all subjects within the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] are forced to respond with the same reaction to every instance of something happening, or suffer tremendous consequences.
+For an example, if you were to block an attack with your full power now every subsequent block has to be the same. It is loosely based on Kantian ethics. 

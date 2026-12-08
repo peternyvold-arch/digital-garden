@@ -1,0 +1,31 @@
+---
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/tiers-of-wielding/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+Across [[Cosmetology/Daikaou/Daikaou\|Daikaou]] [[Exousia/System and Actors/Volites/Volite\|Volites]] earn ranks based on how skilled and powerful they are. A king might for an example send a request for help to an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]] [[Exousia/System and Actors/Volites/Volite\|Volite]] from another kingdom begging her to help clear out a monster infestation. While [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]] and [[Exousia/Tiers of Wielding/Borrowing/Declared\|Declared]] [[Exousia/System and Actors/Volites/Volite\|Volites]] are more common those who reach beyond [[Exousia/Tiers of Wielding/Borrowing/Contracted\|Contracted]] are very few. The tiers are epistemological tools constructed through human experience, while they've been honed over millennia they are not perfect representations of the metaphysical laws governing [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] and [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]].
+
+|                           |                                             |                                                                                                        |
+| ------------------------- | ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Tier of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]]:** | **Rarity per 100.000 [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]] Volites:** | **Major Accomplishment:**                                                                              |
+| 1. [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]]            | - (100.000)                                 | Unlock [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]]                                                                                     |
+| 2. [[Exousia/Tiers of Wielding/Borrowing/Declared\|Declared]]           | 1/5 - (20.000)                              | Identify your [[Exousia/System and Actors/Volites/Proficiencies\|Proficiencies]] and choose your specialty                                              |
+| 3. [[Exousia/Tiers of Wielding/Borrowing/Contracted\|Contracted]]         | 1/10 - (10.000)                             | Make a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] that complements your [[Exousia/System and Actors/Volites/Proficiencies\|Proficiencies]]                |
+| 4. [[Exousia/Tiers of Wielding/Borrowing/Founded\|Founded]]            | 1/50 - (2.000)                              | Create an [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]]                                                                |
+| 5. [[Exousia/Tiers of Wielding/Dividing/Manifested\|Manifested]]         | 1/100 - (1.000)                             | Initial Level [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]]                                                                  |
+| 6. [[Exousia/Tiers of Wielding/Dividing/Ordained\|Ordained]]           | 1/500 - (200)                               | Master a common [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]]                                                              |
+| 7. [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]]           | 1/5.000 - (20)                              | Make a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Guides/Sentient Guides/Sentient Guides\|Sentient Guide]] or [[Guides/Ancient Guides/Ancient Guides\|Ancient Guide]] |
+| 8. [[Exousia/Tiers of Wielding/Dividing/Exalted\|Exalted]]            | 1/10.000 - (10)                             | High Level [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]]                                                                     |
+| 9. [[Exousia/Tiers of Wielding/Possessing/Sovereign\|Sovereign]]          | 1/50.000 - (2)                              | Create a Unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]]                                                              |
+| 10. [[Exousia/Tiers of Wielding/Possessing/Archon\|Archon]]            | 1/100.000 - (1)                             | Highest Level [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]]                                                                  |
+
+Each class has four orders, as such you can be a fourth order [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]] [[Exousia/System and Actors/Volites/Volite\|Volite]] which means you're at the bottom of your tier. Depending on matchups and personal skill a lower tier [[Exousia/System and Actors/Volites/Volite\|Volite]] could defeat a higher tier one though this is rare and represents a failure of classification.
+
+**Some examples of the naming convention:**  
+1st order [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]] 
+4th order [[Exousia/Tiers of Wielding/Dividing/Manifested\|Manifested]]
+3rd order [[Exousia/Tiers of Wielding/Dividing/Exalted\|Exalted]] 
+2nd order [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]]
+
+Each class has a **major accomplishment** you have to achieve before being eligible for promotion to the next class, this accomplishment is seen as the minimum a member of that class should be able to achieve. The major accomplishments are seen in the table.
+![Pasted image 20260210141508.png](/img/user/WIP/Vault/Pasted%20image%2020260210141508.png)
+*Calculations and reflections on the number of [[Exousia/System and Actors/Volites/Volite\|Volites]] in the world.*

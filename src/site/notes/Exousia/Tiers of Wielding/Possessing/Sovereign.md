@@ -1,0 +1,18 @@
+---
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/possessing/sovereign/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+The ninth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]
+As a [[Exousia/Tiers of Wielding/Possessing/Sovereign\|Sovereign]] you do not merely influence reality. You introduce new conditions to it. Your Unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] allows you to reshape environments, dominate vast territories, and impose your perspective as functional truth. You stand at the peak of worldly power. Nations orbit your decisions. Unfortunately, you are not alone at the peak. With [[Guides/Ancient Guides/Ancient Guides\|Ancient Guides]], other [[Exousia/Tiers of Wielding/Possessing/Sovereign\|Sovereigns]], and even [[Exousia/Tiers of Wielding/Possessing/Archon\|Archons]], power at this level does not go uncontested.
+
+To progress through the four orders as a [[Exousia/Tiers of Wielding/Possessing/Sovereign\|Sovereign]] you must begin to dominate and separate your reliance on the [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] that have carried you this far. It is about fundamentally changing your relationship with the [[Exousia/System and Actors/Fundamentals/Guides\|Guides]], [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pacts]], and even [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] itself. Even for those who reach this tier, this is all but impossible. How can you uproot that, which is the very foundation your power is built upon? Truly, almost all fail to sever the reliance that made them possible in the first place.
+
+**Culmination**: The transcendence of reliance. With this you achieve the highest level of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]] and become an [[Exousia/Tiers of Wielding/Possessing/Archon\|Archon]]. The true zenith, the ones above [[Guides/Ancient Guides/Gods/An introduction to Gods\|the Gods]], the last bastions against [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]].
+
+**When [[Exousia/Tiers of Wielding/Tiers of Wielding\|Sovereigns]] clash:**
+Even the mere presence of a [[Exousia/Tiers of Wielding/Tiers of Wielding\|Sovereign]] unleashing their Unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] through their often tremendous [[Exousia/System and Actors/Fundamentals/Willfields\|Willfield]] can rewrite large cities and influence entire countries, even if they're only left unchecked for hours.
+
+A [[Exousia/Tiers of Wielding/Tiers of Wielding\|Sovereign]] of “Order” may create: predictable weather, reinforced gravity, and rigid social hierarchies while a [[Exousia/Tiers of Wielding/Tiers of Wielding\|Sovereign]] of “Wild Bloom” may create: overgrown cities, sentient flora, and, mutable terrain. The only two reasons [[Cosmetology/Daikaou/Daikaou\|Daikaou]] isn't completely overrun by zones of influences filled with bizarre phenomena is the following
+1. Rarity, very few [[Exousia/System and Actors/Volites/Volite\|Volites]] are at this level
+2. Balance, the powerful beings of the world whether they are [[Exousia/System and Actors/Volites/Volite\|Volites]] or [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] engage in a constant balancing act to minimise each others influence. When this balancing act fails is when major events happen, events that often signal the beginning of a new age.
+

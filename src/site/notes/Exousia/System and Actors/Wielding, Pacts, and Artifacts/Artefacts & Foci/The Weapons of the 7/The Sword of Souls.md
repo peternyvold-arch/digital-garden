@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-sword-of-souls/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Sword of Souls\|The Sword of Souls]] was created by an ambitious young [[Exousia/System and Actors/Volites/Volite\|Volite]] during [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]]. The [[Exousia/System and Actors/Volites/Volite\|Volite]] would later be know as [[Characters/Astorans/Arthur Brightblade\|Arthur Brightblade]], the man who repelled darkness. The sword is capable of storing the will, soul, and memories of anyone using it, but if anyone else were to use it afterwards the will, soul, and memories of the original would be reduced to nothingness. Still, this was what has allowed [[Characters/Astorans/Arthur Brightblade\|Arthur Brightblade]] to persist despite his leaning towards [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]]
