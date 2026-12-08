@@ -1,0 +1,8 @@
+---
+{"dg-publish":true,"permalink":"/characters/lorons/ancient-lorons/the-9-members-of-quellith/ragosk-voice-of-the-wild/","dg-note-properties":{}}
+---
+
+A noble from [[Countries/Reloa/Cities in Reloa/Reloa\|Reloa]] he originally planned to level a sacred glade to expand the city but when he came to inspect it something changed within him. He now devoted himself to make humanity live alongside nature respecting it as it respected us. When he became part of [[Countries/Loro/Ancient Loron Society/Quellith\|Quellith]] he was known for his skills with the elements but this was not his greatest strength looking back. After many years of studying and practicing he finally reached the point where he could animate nature itself to help him. Many thought he would use that to dominate nature but instead he became a method of communication between the natural world and civilization. This was what earned him his nickname. During the war his behemoths of animated trees and earth served as siege engines and sometimes even as weapons of terror. He was therefore mostly used during more direct confrontations since when they were employing guerrilla tactics he mostly just concealed them and let nature capture the enemy. He was killed by [[Guides/Ancient Guides/Gods/Nessad, Goddess of Pattern\|Nessad, Goddess of Pattern]] allegedly for interpreting the will of nature differently from her. However, this changed something within the god, maybe it was because of her limiting her own concept of patterns by killing the first mortal to understand a version of nature's true pattern. He was an [[Exousia/Tiers of Wielding/Dividing/Exalted\|Exalted]].
+
+Status: Dead
+![Pasted image 20251122153316.png](/img/user/WIP/Vault/Pasted%20image%2020251122153316.png)

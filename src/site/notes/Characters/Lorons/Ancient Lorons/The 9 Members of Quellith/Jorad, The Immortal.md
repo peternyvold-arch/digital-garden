@@ -1,0 +1,8 @@
+---
+{"dg-publish":true,"permalink":"/characters/lorons/ancient-lorons/the-9-members-of-quellith/jorad-the-immortal/","dg-note-properties":{}}
+---
+
+Jorad, or Jorad the 15th was what people theorised was [[Guides/Ancient Guides/Gods/An introduction to Gods\|the Gods]] attempt to create [[Cosmetology/Daikaou/Mortal Races/Humans\|Humans]] embedded with concepts, like the [[Guides/Ancient Guides/Gods/An introduction to Gods\|Gods]]. The title of Immortal and the Concept and consciousness of all the previous owners was inherited as such the power of them varied but their knowledge and wisdom remained the same. Jorad the 15th searched to break this cycle, seeing as it would eventually lead to madness. This he tried to achieve by tinkering with the mysteries behind his creation, trying to discover what made it so the consciousness was inherited. Whether he achieved this is unknown, however, his ability to manipulate the laws of reality was certainly impressive. He would often use this ability to manipulate gravity tying it to his will. He would make the enemies crash into the ground making them unable to move a muscle. This would later make them easy targets for the rest of the army. His body was found as a mere stain as if thousands of years had passed, a clear indicator of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph's]] interference. He was an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+
+Status: Dead, whether his consciousness is alive is unknown.
+![Pasted image 20251122154539.png](/img/user/WIP/Vault/Pasted%20image%2020251122154539.png)

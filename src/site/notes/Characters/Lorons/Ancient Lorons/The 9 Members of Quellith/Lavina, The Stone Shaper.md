@@ -1,0 +1,9 @@
+---
+{"dg-publish":true,"permalink":"/characters/lorons/ancient-lorons/the-9-members-of-quellith/lavina-the-stone-shaper/","dg-note-properties":{}}
+---
+
+Lavina was the defacto leader of the [[Cosmetology/Daikaou/Mortal Races/Ibdari\|Ibdari]].  She was oddly connected to the stone and earth of [[Cosmetology/Daikaou/Daikaou\|Daikaou]] and learned to use it to bind, harm and create. After joining [[Countries/Loro/Ancient Loron Society/Quellith\|Quellith]] she was in charge of creating many materials and items used by the army, she was also quite talented in burgling since she quite literally could walk through walls. Lavina was killed in a raid before the death of [[Characters/Lorons/Ancient Lorons/King Adas\|King Adas]] by [[Guides/Ancient Guides/Gods/Anmia, God of Becoming\|Anmia, God of Becoming]]. Ironic that [[Guides/Ancient Guides/Gods/An introduction to Gods\|the God]] closest to [[Cosmetology/Eternity/Concepts/Ibda\|Creation]] would strike down those balancing the same knifes edge. However, he did not stop there. [[Guides/Ancient Guides/Gods/Anmia, God of Becoming\|Anmia]] forced the Collapse of thousands of [[Cosmetology/Daikaou/Mortal Races/Ibdari\|Ibdari]] decimating them. The few that were left retreated from [[Countries/Loro/Ancient Loron Society/The Coalition\|The Coalition]]. Some [[Cosmetology/Daikaou/Mortal Races/Ibdari\|Ibdari]] continue to worship [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Lavina, The Stone Shaper\|Lavina]] to this day. As she was the one who put the true terror and evil that [[Guides/Ancient Guides/Gods/An introduction to Gods\|the Gods]] were capable off on display for all other [[Cosmetology/Daikaou/Mortal Races/Ibdari\|Ibdari]] to see.
+She was an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+
+Status: Dead
+![Pasted image 20251122154157.png](/img/user/WIP/Vault/Pasted%20image%2020251122154157.png)

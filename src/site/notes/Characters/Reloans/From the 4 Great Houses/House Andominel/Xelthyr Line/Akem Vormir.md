@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/characters/reloans/from-the-4-great-houses/house-andominel/xelthyr-line/akem-vormir/","dg-note-properties":{}}
+---
+
+An apprentice blacksmith under the Xelthyr line of the Andominel house. His works aren’t what you would expect to find in a great house’s resident blacksmith in truth they’re much worse. This is a favour from [[Characters/Reloans/From the 4 Great Houses/House Andominel/Xelthyr Line/Eria Andominel\|Eria Andominel]], she knew her mother, a great blacksmith and [[Countries/Reloa/Reloan Society/Delver\|Delver]], who in her dying breaths asked her to take Akem under her wing. While he’s certainly improving to some degree because of the input from [[Characters/Reloans/From the 4 Great Houses/House Andominel/Xelthyr Line/Okri Irvon\|Okri Irvon]] he still has a long way to go before he’s anywhere close to his mothers level.
