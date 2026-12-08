@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/countries/loro/loron-society/cultural-quirks/","dg-note-properties":{}}
+---
+
+1. Lorons identify greatly with the place of their birth, seeing it and the nature of it (i.e. mountainous, coastal, desert etc.) as important parts of their identity. Furthermore, they have a strong sense of responsibility towards that place and will often prioritize it as greatly as their own well being. This also creates strong cultural and familial bonds between different 'Mountain people', 'Saltwater people', 'Freshwater people', 'Desert people' and so on as they can more easily see themselves in each other. This tradition was born as a consequence of [[Countries/Loro/Overview of Loro\|Loro's]] devastation during [[History/The Ages/The 3rd Age/The Celestial Rebellion\|The Celestial Rebellion]].

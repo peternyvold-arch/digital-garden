@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/countries/reloa/points-of-interest-in-reloa/tanagrim-street/","dg-note-properties":{}}
+---
+
+Within the centre of [[Countries/Reloa/Cities in Reloa/Reloa\|Reloa]], in the old winding district [[Countries/Reloa/Reloan Society/Wards and Districts\|Heavens Nail]] lies a street. Away from the hagglers and harking of sellers, a quiet oasis. However, one would quickly discover why as distance and direction, the fundamentals for manoeuvring through life, are twisted here. Sometimes you will continue down the same part of the street for hours, other times you might've suddenly reached the end in record time. The reason for this is a dormant scheme of [[Guides/Ancient Guides/Gods/Fallen Gods/Vicis, God of Coherence\|Vicis, God of Coherence]]' creation. What the scheme might try to achieve is yet unknown but one thing is sure. He has a foothold in the very heart of the greatest city in world.
+![Pasted image 20251112154112.png](/img/user/WIP/Vault/Pasted%20image%2020251112154112.png)

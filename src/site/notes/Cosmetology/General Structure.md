@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/cosmetology/general-structure/","dg-note-properties":{}}
+---
+
+In the vastness of [[Cosmetology/Eternity/Eternity\|Eternity]] the world of [[Cosmetology/Daikaou/Daikaou\|Daikaou]] floats, some believing it to be sheltered in the palms of [[Guides/Ancient Guides/Apex/The Maker\|The Maker]]. Layered upon the world, some like a shell, others like a small dot on it's surface, are places that are and are not at the same time. Layers upon the world that can not be traversed by ordinary ways. People know these places as realms. Premier among these are [[Cosmetology/Talir/Talir\|Talir]] and [[Cosmetology/Rilat/Rilat\|Rilat]], the realms of [[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|The Fallen Gods]] and [[Guides/Ancient Guides/Gods/An introduction to Gods\|The Gods]].

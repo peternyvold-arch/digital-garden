@@ -1,0 +1,18 @@
+---
+{"dg-publish":true,"permalink":"/cosmetology/daikaou/mortal-races/dwarves/","dg-note-properties":{}}
+---
+
+[[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]] are widespread in the world, [[Countries/Astora/Overview of Astora\|Astora]], [[Countries/Reloa/Overview of Reloa\|Reloa]], [[Countries/Loro/Overview of Loro\|Loro]], [[Countries/Vryce/Overview of Vryce\|Vryce]] all of them have major populations of [[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]]. They live long lives and reproduce early making them adept at moving into new frontiers and creating sturdy foundations for future generations. One thing all [[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]] share is that they slowly turn to stone and they meet their end when they are fully transformed. How the statues of their ancestors are handled depends on the culture.
+
+Generally, Dwarves are split into three cultures: the Hadean, the Marachen and the Korero.
+
+**The Hadean** are staunch people putting clan and community before everything else, they honour their ancestors and are known to be the best smiths of their people. They own many of the largest mining operations in the entire world and mint the currencies of [[Countries/Reloa/Overview of Reloa\|Reloa]], [[Countries/Loro/Overview of Loro\|Loro]] and [[Countries/Astora/Overview of Astora\|Astora]]. They see themselves as the foundation of the world and as the rightful rulers of it. Their underground kingdom underneath [[Countries/Astora/Overview of Astora\|Astora]] and the smaller expansion in the Ungrimmr territory in [[Countries/Reloa/Overview of Reloa\|Reloa]] are commercial and military powerhouses however they haven't been recognized as sovereign nations.
+
+*"Elfkind are as the trees, the shrubs, and the grass of the world; beautiful but frail. Man is soft, like the soil and mud and clay; useful but filthy. Not [[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]], for we are ancient like the rocky mountain that lies beneath the world. We are the foundation upon which all things rest. We must be strong and orderly to endure the tests of time. Honor thy ancestors and they will continue to bear the same trials as we. They may yet be stone, but their time is not ended."*
+Chronicles of the Hadean, from the 4th Age
+
+**The Marachen** are sailors and navigators, once they were part of the Hadean but several disputes led to them being banished from their lands. Seeing them no longer belonging to anywhere any sensible [[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]] would find a new place to take root, however no matter how much they searched they could never find any. They spend decades then centuries searching for a new land before they realized that they had been home this entire time. Living on the waves and trading goods for a living the Marachen have gone on to dominate sea based trade. Whilst the increasing piracy and privateering is proving a substantial threat they still continue their trade. Their dead are thrown into the sea to never be away from it again. The few that lives on land has settled on the coast of [[Countries/Vryce/Overview of Vryce\|Vryce]].
+
+**The Korero** are the most widespread but also the rarest of the [[Cosmetology/Daikaou/Mortal Races/Dwarves\|Dwarves]]. They are researchers, scholars and historians and are tasked with recording the events of the world and the evolution of the dwarven species as a whole. They have small outposts spread across most countries in the world but their main hold is in [[Countries/Karthokia/Overview of Karthokia\|Karthokia]]. All Korero are if possible returned to their outpost or hold they called home in life after they turn into statues or die early in their adventures to uncover the histories of the world.
+
+

@@ -1,0 +1,8 @@
+---
+{"dg-publish":true,"permalink":"/cosmetology/daikaou/mortal-races/elves/","dg-note-properties":{}}
+---
+
+An ancient species pre-dating all but the [[Characters/Giants/Giants\|Giants]]. In the early days of their empire stretching the entirety of the Reloan continent they were near immortal, they outlived even [[Guides/Sentient Guides/Dragons\|Dragons]]. This, like most of the world, would be changed during [[History/The Ages/The 1st Age/The Ur War\|The Ur War]]. They fostered great [[Exousia/System and Actors/Volites/Volite\|Volites]] and warriors, fighting with elegance and power not seen again for millennia thereafter. They were described in the early text of the younger species like [[Cosmetology/Daikaou/Mortal Races/Humans\|Humans]] as paragons of power and living demigods. Their near immortality and incredible raw potential for [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] was effected by [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]].
+
+Even though [[History/The Ages/The 1st Age/The Ur War\|The Ur War]] was won the slow decline of the elven species started, the first major sign of their fall from power was through their [[History/The Ages/The 3rd Age/Reloan-Elven Cooperation Treaty\|cooperative deal with Reloa]] putting them in a subservient position gradually transitioning towards the role of mere food suppliers. Many [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]] didn't take their sudden mortality well and many of them reached out towards extreme measures to regain their previous brilliance.
+![Pasted image 20251026133544.png](/img/user/WIP/Vault/Pasted%20image%2020251026133544.png)

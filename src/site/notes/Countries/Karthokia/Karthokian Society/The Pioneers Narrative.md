@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/countries/karthokia/karthokian-society/the-pioneers-narrative/","dg-note-properties":{}}
+---
+
+A paper covering scientific and magical advancements released by [[Countries/Karthokia/Points of interest in Karthokia/The Academy\|The Academy]] in [[Countries/Karthokia/Overview of Karthokia\|Karthokia]] once every other week. Any major breakthroughs on those fronts are documented within their papers and they also prove one of the biggest ways to secure sponsors, for it is well known that if your research is featured then your project is destined for success. They also include careful research and study of the [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Great Thinker]]'s designs opening up debates for their purpose and the possibility of replicating them.
