@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/sentient-guides/demon-lords/demon-lords-of-reshaph/zyonrac-demon-lord-of-contagion/","dg-note-properties":{}}
+---
+
+A previous member of the cults of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] before [[History/The Ages/The 5th Age/Mid 5th Age/The Extermination\|The Extermination]]. [[Guides/Sentient Guides/Demon Lords/Demon Lords of Reshaph/Zyonrac, Demon Lord of Contagion\|Zyonrac]] survived the destruction of the cults and it's members and it's said that it was largely his influence that started the corrupting cycle of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] once again. He corrupted the minds rather than the flesh and laid the groundwork for the return of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaphs]] cults. When his mortal body wouldn't last anymore he took the next step in the cycle becoming a [[Guides/Sentient Guides/Demon Lords/Demon Lords\|Demon Lord]] alongside his old master [[Guides/Sentient Guides/Demon Lords/Demon Lords of Reshaph/Oulorg, Demon Lord of Pestilence\|Oulorg, Demon Lord of Pestilence]].
+![Pasted image 20251009191824.png](/img/user/WIP/Vault/Pasted%20image%2020251009191824.png)

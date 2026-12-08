@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/sentient-guides/demon-lords/demon-lords-of-reshaph/rankros-demon-lord-of-death/","dg-note-properties":{}}
+---
+
+Symbolizing the stage of death in the cycle of life, death, decay and rebirth [[Guides/Sentient Guides/Demon Lords/Demon Lords of Reshaph/Rankros, Demon Lord of Death\|Rankros]] is the dead shell that is starting to decay preparing for his eventual rebirth. While many other followers of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] feel uncomfortable around him they understand he's a natural and necessary step of the cycle. [[Guides/Sentient Guides/Demon Lords/Demon Lords of Reshaph/Rankros, Demon Lord of Death\|Rankros]] is said to be an amalgamation of all the killed followers of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] during [[History/The Ages/The 5th Age/Mid 5th Age/The Extermination\|The Extermination]]. As so his personality and motives often changes with the different aspects of those dead cultists taking over.
+![Pasted image 20251009192029.png](/img/user/WIP/Vault/Pasted%20image%2020251009192029.png)

@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/ancient-guides/prime-undead/dead-flame/","dg-note-properties":{}}
+---
+
+The remnants of the Legendary [[Exousia/System and Actors/Volites/Volite\|Volite]] [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Igris, The Flame Blade\|Igris, The Flame Blade]] who after his death at the blade of an [[Guides/Semi-Sentient Guides/Rilatan/Angels\|arch-angel]] became a [[Guides/Sentient Guides/Commander Undead/Shade Knights\|Shade Knights]]. Fuelled by wrath for letting down his [[Characters/Lorons/Ancient Lorons/King Adas\|King]] he breached the border between life and death and returned. Now with his [[Characters/Lorons/Ancient Lorons/King Adas\|King]] dead and without a purpose he roams the empty remains of his [[Countries/Loro/Points of interest in Loro/The Ruined Keep\|castle]] hoping for him to some day return or for someone to carry on his legacy.
+![Pasted image 20251116180029.png](/img/user/WIP/Vault/Pasted%20image%2020251116180029.png)

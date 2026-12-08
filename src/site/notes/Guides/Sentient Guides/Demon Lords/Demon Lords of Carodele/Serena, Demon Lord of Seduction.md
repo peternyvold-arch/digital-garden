@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/sentient-guides/demon-lords/demon-lords-of-carodele/serena-demon-lord-of-seduction/","dg-note-properties":{}}
+---
+
+Known as the Demon-Lord of  seduction, [[Guides/Sentient Guides/Demon Lords/Demon Lords of Carodele/Serena, Demon Lord of Seduction\|Serena]] is one of the most influential demon-lords and holds an incredible amount of power even over her fellow Demon-Lords. Originally, a prostitute that used her position to assassinate people in power she started targeting more and more devout people. She took great joy in seeing them fall from being aspects of good to deranged men with no though except for when she would next return. After many years of this, she eventually manipulating herself into the position as ruler of a decent sized city, however, her unjust rule made the peasants rebel. She was prosecuted and brought to the brink of death before [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]] took her under her arms transforming her to a Demon Lord.
+![Pasted image 20251009192740.png](/img/user/WIP/Vault/Pasted%20image%2020251009192740.png)

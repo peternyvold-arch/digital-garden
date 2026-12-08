@@ -1,0 +1,8 @@
+---
+{"dg-publish":true,"permalink":"/guides/ancient-guides/arch-angels/michelangelo/","dg-note-properties":{}}
+---
+
+Divine Rank: 8
+
+Architect of [[Cosmetology/Rilat/The Infinite Keep\|the Infinite Keep]], Captor of [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum]] and Grand Artificer of the Angelic Host. An arch-angel of many skills that spent millennia imprisoning [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum, The Father of Artifice]] whilst he worked on [[Countries/Karthokia/Points of interest in Karthokia/The Abyssal Prison\|The Abyssal Prison]] alongside him for a small chance of freedom. This alongside the creation of [[Cosmetology/Rilat/The Infinite Keep\|the Infinite Keep]] rank among his premier achievements. Quite impressive considering how uncooperative [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum]] was throughout the entire process. [[Guides/Ancient Guides/Arch-Angels/Michelangelo\|Michelangelo]], however, is never idle and when he's not tinkering in his workshops or searching for the escaped [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum]] he is on the battlefield testing his blades and extremely durable lightweight armour. And each time he returns his enemies are faced with the power of his ever improving designs.
+![Pasted image 20251009152240.png](/img/user/WIP/Vault/Pasted%20image%2020251009152240.png)

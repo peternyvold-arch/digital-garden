@@ -1,0 +1,12 @@
+---
+{"dg-publish":true,"permalink":"/guides/ancient-guides/gods/fallen-gods/carodele-goddess-of-identity/","dg-note-properties":{}}
+---
+
+[[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|The Fallen Goddess]] of Identity. Once an extremely popular and powerful [[Guides/Ancient Guides/Gods/An introduction to Gods\|God]], [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]] fell unlike the others. She hated [[Guides/Ancient Guides/Apex/The Maker\|The Maker]], more specifically, his decision to create [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] making the [[Exousia/System and Actors/Fundamentals/Collapse Direction\|Collapse Direction]] be between [[Cosmetology/Eternity/Concepts/Ibda\|Creation]] and [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] robbing the world of true freedom. She hated how her desires and emotions and her love for [[Characters/Lorons/Ancient Lorons/King Adas\|Adas]], her very identity, was denied by this one action. She hated that it 'forced' her to be part of the covenant that killed her love. Because the only thing the Goddess of Identity loved more than [[Characters/Lorons/Ancient Lorons/King Adas\|Adas]] was herself and to find a path to stability even he would be sacrificed.
+
+However, when the idea of resuming attempts to change the [[Exousia/System and Actors/Fundamentals/Collapse Direction\|Collapse Direction]] was spoken by [[Guides/Ancient Guides/Gods/Fallen Gods/Vicis, God of Coherence\|Vicis, God of Coherence]] she realised that the way to do so would be through identity and the desire it brought, her desire for a different world, a perfect world where one could pursue themselves without worrying about [[Cosmetology/Eternity/Concepts/Ibda\|Creation]] or [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]].
+
+Their [[Guides/Ancient Guides/Arch-Demons/Arch-Demons\|Arch-Demons]]:
+	• [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Lilith, Arch-Demon of Perfection\|Lilith, Arch-Demon of Perfection]]
+	• [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Evelyn, Arch-Demon of Pleasure\|Evelyn, Arch-Demon of Pleasure]]
+	• [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Asmodeus, Arch-Demon of Desire\|Asmodeus, Arch-Demon of Desire]]

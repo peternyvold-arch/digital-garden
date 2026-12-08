@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/ancient-guides/arch-demons/arch-demons-of-carodele/asmodeus-arch-demon-of-desire/","dg-note-properties":{}}
+---
+
+[[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Carodele/Asmodeus, Arch-Demon of Desire\|Asmodeus]] is who most people would think about when hearing about an arch-demon of [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]]. He lives an extravagant life in a enormous castle, ruling [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele's]] part of [[Cosmetology/Talir/Talir\|Talir]]. He desires to spread his ideals to spread the love and passion of [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]] to all parts of the world whether in [[Cosmetology/Daikaou/Daikaou\|Daikaou]] or [[Cosmetology/Talir/Talir\|Talir]]. To achieve this he has several projects in action at all times earning him the nickname as the most scheming demon, only outside of [[Guides/Ancient Guides/Gods/Fallen Gods/Vicis, God of Coherence\|Vicis']] territory of course.
+![Pasted image 20251009170557.png](/img/user/WIP/Vault/Pasted%20image%2020251009170557.png)![Pasted image 20251009170604.png](/img/user/WIP/Vault/Pasted%20image%2020251009170604.png) 
