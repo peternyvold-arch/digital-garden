@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/characters/astorans/royalty/lian-al-lier-hand-of-asriel/","dg-note-properties":{}}
+---
+
+The current holder of the title hand of [[Guides/Ancient Guides/Gods/Asriel, God of Memory\|Asriel]]. The title is bestowed upon the person who's judged to be worthy of overseeing that [[Guides/Ancient Guides/Gods/Asriel, God of Memory\|Asriel's]] will is enforced throughout the land and that his word is done. The current holder of the title, [[Characters/Astorans/Royalty/Lian Al'Lier, Hand of Asriel\|Lian Al'Lier]], is the cousin of [[Characters/Astorans/Royalty/Queen Anriea Al'Leir\|Queen Anriea Al'Leir]]. He's taken a much less passive approach to being the hand of [[Guides/Ancient Guides/Gods/Asriel, God of Memory\|Asriel]] instead of focusing on laws and administration he's investigating illegal facilities and other places where the good work of [[Guides/Ancient Guides/Gods/Asriel, God of Memory\|Asriel]] is desecrated. He's an [[Exousia/Tiers of Wielding/Dividing/Ordained\|Ordained]]
+![Pasted image 20251005095605.png](/img/user/WIP/Vault/Pasted%20image%2020251005095605.png)

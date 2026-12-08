@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/characters/kovians/zadrathi/phalians/sebastian-phalia/","dg-note-properties":{}}
+---
+
+The missing second in command of the [[Countries/Kovia/Kovian Society/The Three Lineages\|Phalians]]. He's currently imprisoned in [[Countries/Karthokia/Points of interest in Karthokia/The Abyssal Prison\|The Abyssal Prison]] where he met and befriended [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum, The Father of Artifice]] before his eventual escape.  When he was operating in [[Countries/Kovia/Overview of Kovia\|Kovia]] he was known for his curiosity towards [[Cosmetology/Daikaou/Mortal Races/Humans\|Humans]]. He is an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+![Pasted image 20251018114302.png](/img/user/WIP/Vault/Pasted%20image%2020251018114302.png)![Pasted image 20251018114311.png](/img/user/WIP/Vault/Pasted%20image%2020251018114311.png)![Pasted image 20251018114317.png](/img/user/WIP/Vault/Pasted%20image%2020251018114317.png)

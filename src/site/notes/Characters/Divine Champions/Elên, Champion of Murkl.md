@@ -1,0 +1,10 @@
+---
+{"dg-publish":true,"permalink":"/characters/divine-champions/elen-champion-of-murkl/","dg-note-properties":{}}
+---
+
+[[Characters/Divine Champions/Elên, Champion of Murkl\|Elên, Champion of Murkl]], like most other [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]], longed for a return to their glory prior to [[History/The Ages/The 1st Age/The Ur War\|The Ur War]]. For this she would sacrifice everything, some would rightly say that she was on the threshold of madness. [[Guides/Ancient Guides/Gods/Murkl, God of Threshold\|Murkl, God of Threshold]] decided to make her his [[Characters/Divine Champions/Divine Champions\|Divine Champion]], but while she would now constantly exist on the threshold before death effectively making her immortal it was not like she had imagined. 
+
+For everyone else did not exist on that threshold. Everyone else died, every friend, family member or even just acquaintance. They would all die and leave her. Every new adventure ended, they parted ways and in the blink of an eye they were all old and crippled by age or even dead.
+
+This existence was torturous for [[Characters/Divine Champions/Elên, Champion of Murkl\|Elên, Champion of Murkl]] who'd wanted to share her 'glory' with all [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]]. However, [[Guides/Ancient Guides/Gods/Murkl, God of Threshold\|Murkl, God of Threshold]] was not without pity. As long as [[Characters/Divine Champions/Elên, Champion of Murkl\|Elên]] served dutifully and restlessly as his [[Characters/Divine Champions/Divine Champions\|Divine Champion]] she would be able to spend time with a select handful of individuals even past their death as [[Guides/Ancient Guides/Gods/Murkl, God of Threshold\|Murkl, God of Threshold]] would keep them at the threshold. And as such the Soul Guide, Herder of the Lost, and the Blade of Sorrow was born anew. She's an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+![Pasted image 20251009123341.png](/img/user/WIP/Vault/Pasted%20image%2020251009123341.png)

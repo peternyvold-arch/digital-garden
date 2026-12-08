@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/characters/astorans/arthur-brightblade/","dg-note-properties":{}}
+---
+
+A legendary [[Exousia/System and Actors/Volites/Volite\|Volite]], the founder of [[Countries/Astora/Astoran Society/Organisations in Astora/The Moon Order\|The Moon Order]], the one [[Countries/Reloa/Reloan Society/Delver Companies/The Brightblade Company\|The Brightblade Company]] is named after, wielder of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Sword of Souls\|The Sword of Souls]]. However, he is still affected by [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]], his mind constantly leaning towards [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]], towards [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]]. Thus he is only conscious when needed and is reserved for truly dangerous situations. He's a [[Exousia/Tiers of Wielding/Possessing/Sovereign\|Sovereign]].
+![Pasted image 20251120204513.png](/img/user/WIP/Vault/Pasted%20image%2020251120204513.png)

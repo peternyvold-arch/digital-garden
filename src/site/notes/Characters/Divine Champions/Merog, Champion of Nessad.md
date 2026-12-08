@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/characters/divine-champions/merog-champion-of-nessad/","dg-note-properties":{}}
+---
+
+A prominent scholar and teacher at [[Countries/Karthokia/Points of interest in Karthokia/The Academy\|the Academy]] in [[Countries/Karthokia/Overview of Karthokia\|Karthokia]] who is respected even though he worships what from their perspective is a mere [[Exousia/System and Actors/Fundamentals/Guides\|Guide]], [[Guides/Ancient Guides/Gods/Nessad, Goddess of Pattern\|Nessad, Goddess of Pattern]]. However, almost no one in [[Countries/Karthokia/Overview of Karthokia\|Karthokia]] knows his identity as a [[Characters/Divine Champions/Divine Champions\|Divine Champion]]. His skills lets him ensure everything falls into beneficial patterns as well as bending the natural world and its phenomena, like lightning to his will. He can even shape it into objects and change it's usual behavioural pattern. He's an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+![Pasted image 20251009141156.png](/img/user/WIP/Vault/Pasted%20image%2020251009141156.png)

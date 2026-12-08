@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/characters/divine-champions/ans-champion-of-orun/","dg-note-properties":{}}
+---
+
+A [[Exousia/System and Actors/Volites/Volite\|Volite]] that is most elusive, especially compared to his fellow [[Characters/Divine Champions/Divine Champions\|Divine Champions]]. Originally, [[Characters/Divine Champions/Ans, Champion of Orun\|Ans]] was exposed to [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] at a young age and was beginning to fade away from existence, this was seen with the concept of time having no effect on him. It was in this weird state that [[Guides/Ancient Guides/Gods/Orun, God of Time\|Orun, God of Time]] found him, and to break him free of his predicament, made him his [[Characters/Divine Champions/Divine Champions\|Divine Champion]]. He now searches the world for traces of [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]], hoping to save others like [[Guides/Ancient Guides/Gods/Orun, God of Time\|Orun, God of Time]] once saved him. He's an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]].
+![Pasted image 20260317101320.png](/img/user/WIP/Vault/Pasted%20image%2020260317101320.png)
