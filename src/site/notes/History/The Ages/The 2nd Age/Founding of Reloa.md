@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-2nd-age/founding-of-reloa/","dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-2215-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251018204639.png]]"],"fc-display-name":"EventName"}}
+---
+
+The day when migrants from the then lush [[Countries/Loro/Overview of Loro\|Loro]] found [[Countries/Reloa/Points of interest in Reloa/The Spire\|The Spire]] and decided to settle around it founding [[Countries/Reloa/Cities in Reloa/Reloa\|Reloa]]. Among them were the first 5 people who entered [[Countries/Reloa/Points of interest in Reloa/The Spire\|The Spire]], and who the governmental structure of [[Countries/Reloa/Reloan Society/The 4 Great Houses\|The 4 Great Houses]] and [[Countries/Reloa/Overview of Reloa\|Reloa]] at large is based upon.

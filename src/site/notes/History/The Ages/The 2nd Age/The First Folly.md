@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-2nd-age/the-first-folly/","dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-2522-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251111113125.png]]"],"fc-display-name":"EventName"}}
+---
+
+Much like [[History/The Ages/The 1st Age/The First Sacrifice\|The First Sacrifice]] [[History/The Ages/The 2nd Age/The First Folly\|The First Folly]] was an event where an [[Exousia/Tiers of Wielding/Possessing/Archon\|Archon]] had an immense impact on human history. However, this time it was for the worse. The [[Exousia/Tiers of Wielding/Possessing/Archon\|Archon]] [[Characters/Astorans/Oidinger\|Oidinger]] collapsed towards [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] in a catastrophic event leading to [[History/The Ages/The 2nd Age/'Her' Coming\|'Her' Coming]], the second [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]] incursion into [[Cosmetology/Daikaou/Daikaou\|Daikaou]] ever. Luckily, the scale was far smaller than [[History/The Ages/The 1st Age/The Ur War\|The Ur War]].

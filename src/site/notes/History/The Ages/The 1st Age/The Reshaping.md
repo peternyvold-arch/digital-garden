@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-1st-age/the-reshaping/","dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-4696-01-01","fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251005104334.png]]"],"fc-display-name":"EventName"}}
+---
+
+A direct consequnce of [[History/The Ages/The 1st Age/The Ur War\|The Ur War]]. Even after [[History/The Ages/The 1st Age/The First Sacrifice\|The First Sacrifice]], and many others to complement it, the aftermath of [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] threw the world's geography into chaos destroying most cities and sights of [[History/The Ages/The 1st Age/The Age of Ancients\|The Age of Ancients]]
+![Pasted image 20251005104334.png](/img/user/WIP/Vault/Pasted%20image%2020251005104334.png)*A dragon facing of against it's previous ally, an elven mage, but due to the [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]] influence they can no longer recognize nor reason with her.*
