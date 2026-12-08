@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/history/the-ages/the-5th-age/mid-5th-age/the-extermination/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"868-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251013161500.png]]"],"fc-display-name":"EventName"}}
+---
+
+A large scale  purge of the followers of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] after they had grown strong and spread through most of the known world. This is the most recent endeavour with the direct support of [[Guides/Ancient Guides/Gods/An introduction to Gods\|the Gods]].
+![Pasted image 20251013161500.png](/img/user/WIP/Vault/Pasted%20image%2020251013161500.png)*The Church of Salvation, a Worldwill created by worshippers of [[Guides/Ancient Guides/Gods/Murkl, God of Threshold\|Murkl, God of Threshold]] with help from his divine inspiration. It was deployed during the raid on the religious centres of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]]*
