@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/worldwills/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/worldwills/","dg-note-properties":{}}
 ---
 
 With sufficient skill and power, a [[Exousia/System and Actors/Volites/Volite\|Volite]] can externalize their [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] into reality.  

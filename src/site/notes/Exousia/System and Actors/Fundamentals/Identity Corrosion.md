@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/identity-corrosion/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/identity-corrosion/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Fundamentals/Identity Corrosion\|Identity Corrosion]] is the gradual alteration of a [[Exousia/System and Actors/Volites/Volite\|Volite]]’s self caused by alignment with a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] through a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]].

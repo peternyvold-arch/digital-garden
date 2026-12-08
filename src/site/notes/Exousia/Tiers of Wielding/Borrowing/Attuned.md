@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/attuned/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/attuned/","dg-note-properties":{}}
 ---
 
 The first tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

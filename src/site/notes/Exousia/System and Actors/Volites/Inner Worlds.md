@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/inner-worlds/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/inner-worlds/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] is enforcing your will upon creation. Without a will, without an ego there is no way to [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wield]]. Creating an [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] is crystalizing your will, realizing it in your mind. Once you have made your [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] you know exactly what your goals and desires are and thus what you want to change in the world.

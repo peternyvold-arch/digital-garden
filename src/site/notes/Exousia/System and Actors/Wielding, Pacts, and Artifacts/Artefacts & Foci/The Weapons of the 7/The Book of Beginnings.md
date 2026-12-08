@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-book-of-beginnings/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-book-of-beginnings/","dg-note-properties":{}}
 ---
 
 The strongest [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]]. It was the very first [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] to be created through [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]] instead of through a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]. What it contains remains a mystery, however, it is rumoured to grant glimpses into the ancient actions of [[Guides/Ancient Guides/Apex/The Maker\|The Maker]] himself during the forging of Concepts, which predates even [[History/The Ages/The 1st Age/The Age of Ancients\|The Age of Ancients]]. 

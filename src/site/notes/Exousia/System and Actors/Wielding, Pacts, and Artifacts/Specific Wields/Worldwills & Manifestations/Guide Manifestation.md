@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/guide-manifestation/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/guide-manifestation/","dg-note-properties":{}}
 ---
 
 Alongside [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwills]], [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Guide Manifestation\|Guide Manifestation]] represents the pinnacle of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]].

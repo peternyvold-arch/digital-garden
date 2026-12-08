@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/possessing/archon/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/possessing/archon/","dg-note-properties":{}}
 ---
 
 The tenth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

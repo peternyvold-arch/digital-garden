@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/ordained/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/ordained/","dg-note-properties":{}}
 ---
 
 The sixth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/manifested/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/manifested/","dg-note-properties":{}}
 ---
 
 The fifth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

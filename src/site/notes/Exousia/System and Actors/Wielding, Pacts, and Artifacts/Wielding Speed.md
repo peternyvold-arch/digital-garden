@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/wielding-speed/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/wielding-speed/","dg-note-properties":{}}
 ---
 
 Enforcing your will upon the world and fundamentally changing it is no easy nor quick process. As such, to achieve speeds capable of reacting to a stray arrow or an opposing [[Exousia/System and Actors/Volites/Volite\|Volites]] attack shortcuts are needed. This is partly the reason for the common use of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Foci\|Foci]], whether in terms of your hands or specific items, associating a specific [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wield]] with a general movement allows for subconscious high-speed calculation, visualization and manifestation.

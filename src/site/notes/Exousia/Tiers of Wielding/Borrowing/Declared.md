@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/declared/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/declared/","dg-note-properties":{}}
 ---
 
 The second tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

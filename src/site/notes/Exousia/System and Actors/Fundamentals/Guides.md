@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/guides/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/guides/","dg-note-properties":{}}
 ---
 
 A [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] acts as protection for a [[Exousia/System and Actors/Volites/Volite\|Volite]] when [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]], allowing them to draw deeper from [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]]. Any being that has both the capacity to touch [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] through a Concept and the ability to act as a membrane for others is a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]. However, [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] are not created equal and are limited in scope and scale. [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] consist of:

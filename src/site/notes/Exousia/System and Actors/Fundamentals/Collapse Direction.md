@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/collapse-direction/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/collapse-direction/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] originally only contained [[Cosmetology/Eternity/Concepts/Ibda\|Creation]]. [[Guides/Ancient Guides/Apex/The Maker\|The Maker]], in his quest for death, created the other pole: [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]].

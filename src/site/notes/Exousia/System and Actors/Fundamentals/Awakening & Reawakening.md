@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/awakening-and-reawakening/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/awakening-and-reawakening/","dg-note-properties":{}}
 ---
 
 Your Awakening is your first contact with [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] that turns you into a [[Exousia/System and Actors/Volites/Volite\|Volite]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/foci/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/foci/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] is done more efficiently through a medium of visualization. In its most basic form it looks like the [[Exousia/System and Actors/Volites/Volite\|Volite]]'s hands, and the use of these are often part of basic [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] training.

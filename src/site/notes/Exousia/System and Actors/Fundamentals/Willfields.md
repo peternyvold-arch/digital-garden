@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/willfields/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/willfields/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Fundamentals/Willfields\|Willfields]] are the passive spatial extension of a [[Exousia/System and Actors/Volites/Volite\|Volite]]’s Will into the surrounding environment.

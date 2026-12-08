@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/exousia/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/exousia/","dg-note-properties":{}}
 ---
 
 Forever beyond the horizon there is a blazing sun, a wellspring of infinite power, of life and death, might and weakness, love and hate. This power is the dormant power of [[Guides/Ancient Guides/Apex/The Maker\|The Maker]]. Their authority, the very concept that represents them; creation. 

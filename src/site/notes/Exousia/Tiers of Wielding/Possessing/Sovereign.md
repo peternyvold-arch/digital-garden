@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/possessing/sovereign/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/possessing/sovereign/","dg-note-properties":{}}
 ---
 
 The ninth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

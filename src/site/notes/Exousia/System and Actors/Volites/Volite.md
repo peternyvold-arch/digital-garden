@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/volite/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/volite/","dg-note-properties":{}}
 ---
 
 Any individual capable of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]], whether unassisted or using a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] is called a [[Exousia/System and Actors/Volites/Volite\|Volite]]. 

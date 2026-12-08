@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/over-wielding/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/fundamentals/over-wielding/","dg-note-properties":{}}
 ---
 
 Each [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] has a distinct capacity for [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]]. Going above this limit causes the same effect on the [[Exousia/System and Actors/Volites/Volite\|Volite]] as [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] unaided. 

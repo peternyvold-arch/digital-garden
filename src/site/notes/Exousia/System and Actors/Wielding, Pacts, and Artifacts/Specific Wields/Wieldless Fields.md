@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/wieldless-fields/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/wieldless-fields/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] has for long been known as authority over the world, abjuration [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] is the authority over [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]]. This is most clearly seen in its ability to create fields and zones wherein certain forms of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]], or even all forms of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]], are nullified. This, however, often comes at the cost of several restrictions and takes long to set-up and is therefore a very impractical offensive tool

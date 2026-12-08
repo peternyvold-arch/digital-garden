@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/tiers-of-wielding/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/tiers-of-wielding/","dg-note-properties":{}}
 ---
 
 Across [[Cosmetology/Daikaou/Daikaou\|Daikaou]] [[Exousia/System and Actors/Volites/Volite\|Volites]] earn ranks based on how skilled and powerful they are. A king might for an example send a request for help to an [[Exousia/Tiers of Wielding/Dividing/Anointed\|Anointed]] [[Exousia/System and Actors/Volites/Volite\|Volite]] from another kingdom begging her to help clear out a monster infestation. While [[Exousia/Tiers of Wielding/Borrowing/Attuned\|Attuned]] and [[Exousia/Tiers of Wielding/Borrowing/Declared\|Declared]] [[Exousia/System and Actors/Volites/Volite\|Volites]] are more common those who reach beyond [[Exousia/Tiers of Wielding/Borrowing/Contracted\|Contracted]] are very few. The tiers are epistemological tools constructed through human experience, while they've been honed over millennia they are not perfect representations of the metaphysical laws governing [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] and [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]].

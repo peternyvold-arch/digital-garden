@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/volite-society/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/volite-society/","dg-note-properties":{}}
 ---
 
 1. [[Exousia/System and Actors/Volites/Volite\|Volite]] society is, in many places, exceedingly hierarchical and showing respect to your betters is not just expected but demanded. Specific titles and honorifics depend on the individual in question and your relation to said individual but several standard titles exist to be used generally and when you're unsure of the exact difference in standing between you and the one you're talking to. Some of these include:

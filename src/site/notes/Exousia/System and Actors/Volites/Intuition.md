@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/intuition/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/intuition/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Volites/Intuition\|Intuition]] is a [[Exousia/System and Actors/Volites/Volite\|Volite]]’s ability to unconsciously perform the processes required for [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]].

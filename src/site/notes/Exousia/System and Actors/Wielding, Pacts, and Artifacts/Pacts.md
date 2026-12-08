@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/pacts/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/pacts/","dg-note-properties":{}}
 ---
 
 As the name suggests [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pacts]] are an agreement between a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] and a [[Exousia/System and Actors/Volites/Volite\|Volite]]. These [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pacts]] outline the relationship between the [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] and the [[Exousia/System and Actors/Volites/Volite\|Volite]] using said [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]. 

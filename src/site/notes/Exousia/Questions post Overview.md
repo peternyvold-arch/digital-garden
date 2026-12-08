@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/questions-post-overview/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/questions-post-overview/","dg-note-properties":{}}
 ---
 
 1. What exactly is a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]? I get the concept idea, but what makes a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] unique as a concept? Why can some concepts help yield the power, whilst others still allows you to die

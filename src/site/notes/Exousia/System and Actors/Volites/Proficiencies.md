@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/proficiencies/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/proficiencies/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Volites/Proficiencies\|Proficiencies]] are the inherent patterns through which a [[Exousia/System and Actors/Volites/Volite\|Volite]] interacts with [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]].

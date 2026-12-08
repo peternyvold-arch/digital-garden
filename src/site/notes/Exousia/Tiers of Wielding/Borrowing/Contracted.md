@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/contracted/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/contracted/","dg-note-properties":{}}
 ---
 
 The third tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

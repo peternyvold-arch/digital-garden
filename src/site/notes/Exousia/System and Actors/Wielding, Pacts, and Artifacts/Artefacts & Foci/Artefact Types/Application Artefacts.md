@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/artefact-types/application-artefacts/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/artefact-types/application-artefacts/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefact Types/Application Artefacts\|Application Artefacts]] exist in two main categories:  

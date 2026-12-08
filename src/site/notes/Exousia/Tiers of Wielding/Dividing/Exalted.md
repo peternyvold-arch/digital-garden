@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/exalted/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/exalted/","dg-note-properties":{}}
 ---
 
 The eight tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

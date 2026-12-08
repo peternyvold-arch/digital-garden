@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-clock-outside-time/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-clock-outside-time/","dg-note-properties":{}}
 ---
 
 Before [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] even time is but a flimsy construct. [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Clock Outside Time\|The Clock Outside Time]] can completely remove its user from the stream of time but it's up to the wielder to return to their desired time themselves.

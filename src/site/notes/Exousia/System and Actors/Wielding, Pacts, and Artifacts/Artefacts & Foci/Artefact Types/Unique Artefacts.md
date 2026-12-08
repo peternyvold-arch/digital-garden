@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/artefact-types/unique-artefacts/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/artefact-types/unique-artefacts/","dg-note-properties":{}}
 ---
 
 This [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] type is always the product of a pact with a [[Guides/Sentient Guides/Sentient Guides\|Sentient Guide]] or [[Guides/Ancient Guides/Ancient Guides\|Ancient Guide]]. It is a type of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] that specifically suits the unique combination of [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] types of the [[Exousia/System and Actors/Volites/Volite\|Volite]], and it is created by the original [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] separating a part of itself into the new [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefact Types/Unique Artefacts\|Unique Artefact]].

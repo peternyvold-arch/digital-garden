@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/founded/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/borrowing/founded/","dg-note-properties":{}}
 ---
 
 The fourth tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

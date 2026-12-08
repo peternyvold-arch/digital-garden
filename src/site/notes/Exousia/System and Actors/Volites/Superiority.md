@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/superiority/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/superiority/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Volites/Superiority\|Superiority]] is the reinforcement of a [[Exousia/System and Actors/Volites/Volite\|Volite]]’s authority over [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] through demonstrated conviction. Because [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] is Will made manifest, it responds not only to capability, but to **certainty**. A [[Exousia/System and Actors/Volites/Volite\|Volite]] can increase their effective power by imposing deliberate constraints on their own [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]]. These constraints act as proof of confidence. Proof that their Will does not require total freedom to assert itself.

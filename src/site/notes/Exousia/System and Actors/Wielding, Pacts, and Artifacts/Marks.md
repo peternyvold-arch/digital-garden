@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/marks/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/marks/","dg-note-properties":{}}
 ---
 
 [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Marks\|Marks]] are the physical or metaphysical imprints left on a [[Exousia/System and Actors/Volites/Volite\|Volite]] as a result of forming a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]].

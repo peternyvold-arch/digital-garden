@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/wielding/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/wielding/","dg-note-properties":{}}
 ---
 
 The act of using [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] to create supernatural phenomena. As [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] is the dormant authority of [[Guides/Ancient Guides/Apex/The Maker\|The Maker]] this act is incredibly dangerous and requires a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]].

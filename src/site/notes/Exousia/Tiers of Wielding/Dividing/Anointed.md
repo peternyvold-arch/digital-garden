@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/anointed/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/tiers-of-wielding/dividing/anointed/","dg-note-properties":{}}
 ---
 
 The seventh tier of [[Exousia/System and Actors/Volites/Volite\|Volites]]

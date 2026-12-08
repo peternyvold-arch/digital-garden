@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/assorted-possible-wields/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/assorted-possible-wields/","dg-note-properties":{}}
 ---
 
 These [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wields]] are ranked based on how common they are/what level of mastery they require.

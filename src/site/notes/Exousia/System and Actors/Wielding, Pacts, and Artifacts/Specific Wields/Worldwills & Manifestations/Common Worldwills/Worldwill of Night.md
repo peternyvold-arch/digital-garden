@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/common-worldwills/worldwill-of-night/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/common-worldwills/worldwill-of-night/","dg-note-properties":{}}
 ---
 
 Monochrome, jagged bleak daggers piercing up from the ground towards the sky. A place devoid of hope, of any feeling but despair. The dark is encroaching from the ground and sky, trying to swallow you, trying to devour your very being. You're inside the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Common Worldwills/Worldwill of Night\|Worldwill of Night]]. Within it Abjuration and Manipulation is more effective and the very world bends to the will of the [[Exousia/System and Actors/Volites/Volite\|Volite]]. It emphasises [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]]
