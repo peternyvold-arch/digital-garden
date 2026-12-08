@@ -1,5 +1,0 @@
----
-{"dg-publish":true,"permalink":"/history/the-ages/the-1st-age/serath-s-experiment/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-4702-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20260214234205.png]]"],"fc-display-name":"EventName"}}
----
-
-[[Guides/Ancient Guides/Gods/Fallen Gods/Serath, God of Transcendence\|Serath, God of Transcendence]] attempts to change the [[Exousia/System and Actors/Fundamentals/Collapse Direction\|Collapse Direction]]. Instead of just Creation and [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] it should also contain a third pole, an equilibrium defined by stability and coherence. This attempt had catastrophic consequences for the world as it leads to [[History/The Ages/The 1st Age/The Ur War\|The Ur War]], [[History/The Ages/The 1st Age/The Reshaping\|The Reshaping]], and eventually [[History/The Ages/The 1st Age/The Divine Agreement\|The Divine Agreement]]

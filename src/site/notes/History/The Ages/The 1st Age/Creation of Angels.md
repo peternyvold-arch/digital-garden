@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/history/the-ages/the-1st-age/creation-of-angels/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-3852-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251010153247.png]]"],"fc-display-name":"EventName"}}
----
-
-[[Guides/Semi-Sentient Guides/Rilatan/Angels\|Angels]], and other [[Guides/Guide Identity\|Divine Guides]], were created to protect [[History/The Ages/The 1st Age/The Divine Agreement\|The Divine Agreement]] and serve [[Guides/Ancient Guides/Gods/An introduction to Gods\|The Gods]] single-mindedly. This was done over a long time by promoting Concepts aligning with [[History/The Ages/The 1st Age/The Divine Agreement\|The Divine Agreement]] and through careful nurturing of Sentience and Will within these budding [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] 
-![Pasted image 20251010153247.png](/img/user/WIP/Vault/Pasted%20image%2020251010153247.png)

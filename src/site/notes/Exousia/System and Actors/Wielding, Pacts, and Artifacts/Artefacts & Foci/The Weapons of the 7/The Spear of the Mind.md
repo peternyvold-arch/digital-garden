@@ -1,5 +1,0 @@
----
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-spear-of-the-mind/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-A legendary weapon going by many names in [[Countries/Reloa/Overview of Reloa\|Reloa]]. It is an [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] that only the leader of [[Countries/Reloa/Reloan Society/Organisations in Reloa/The Guild\|The Guild]] is allowed to use and only in the most dire situations. The Spear defies logic and confuses the mind, it can remove memories and pierce the mind. It's said to be a piece of the oblivion itself, so it destroys the mind of whoever it comes into contact with. Nothing has survived more than 7 strikes from the weapon, the soul seemingly being reduced to nothing on the seventh strike. It was created by the first person to ever enter [[Countries/Reloa/Points of interest in Reloa/The Spire\|The Spire]] to help her delve ever deeper. 

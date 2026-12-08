@@ -1,6 +1,0 @@
----
-{"dg-publish":true,"permalink":"/history/the-ages/the-5th-age/early-5th-age/the-draconic-imprisonment/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"1-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251013160856.png]]"],"fc-display-name":"EventName"}}
----
-
-Seeing the devastation caused by his kin, their negative effect on all other living beings, and their deterioration towards [[Cosmetology/Eternity/Concepts/Zadrite\|Oblivion]] ( a trend starting with [[History/The Ages/The 1st Age/The Ur War\|The Ur War]]), the Ur Dragon, [[Guides/Ancient Guides/Elder Dragons/Arcturus\|Arcturus]],  decided to imprison the [[Guides/Ancient Guides/Elder Dragons/Elder Dragons\|Elder Dragons]] alongside most of his kin. Publicly, humanity achieved this feat but in reality their contributions were miniscule.
-![Pasted image 20251013160856.png](/img/user/WIP/Vault/Pasted%20image%2020251013160856.png)

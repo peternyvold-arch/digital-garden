@@ -1,8 +1,0 @@
----
-{"dg-publish":true,"permalink":"/history/the-ages/the-4th-age/the-taliran-wars/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"-1094-01-01","aat-event-end-date":"-955-01-01","fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20251013152839.png]]"],"fc-display-name":"EventName"}}
----
-
-A gruesome war between the [[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|Fallen Gods]] and the [[Guides/Ancient Guides/Gods/An introduction to Gods\|Gods]]. Here [[Guides/Semi-Sentient Guides/Taliran/Demons\|Demons]] and [[Guides/Semi-Sentient Guides/Rilatan/Angels\|Angels]] clashed without stop as [[Guides/Ancient Guides/Gods/An introduction to Gods\|Gods]] fought their [[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|Fallen Brethren]]. All of this to determine who could most easily affect [[Cosmetology/Daikaou/Daikaou\|Daikaou]] and thus whether [[History/The Ages/The 1st Age/The Divine Agreement\|The Divine Agreement]] would effectively stand or fall. 
-
-Luckily, despite being of a magnitude similar to [[History/The Ages/The 3rd Age/The Celestial Rebellion\|The Celestial Rebellion]] the damage to mortals was far less. After years of prolonged combat and injuries near fatal, even for godlike beings, the results was a pyrrhic victory for the [[Guides/Ancient Guides/Gods/An introduction to Gods\|Gods]]. However, if another full scale invasion was ever to be launched who knows who would win in the end...
-![Pasted image 20251013152839.png](/img/user/WIP/Vault/Pasted%20image%2020251013152839.png)

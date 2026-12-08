@@ -1,7 +1,0 @@
----
-{"dg-publish":true,"permalink":"/history/the-ages/the-5th-age/late-5th-age/launch-of-the-4th-expedition/","tags":["gardenEntry"],"dg-note-properties":{"aat-render-enabled":true,"timelines":["timelinename"],"aat-event-start-date":"1242-01-01","aat-event-end-date":null,"fc-category":"Event Category 1","cssclasses":["![[WIP/Vault/Pasted image 20260214221956.png]]"],"fc-display-name":"EventName"}}
----
-
-The beginning of the 4th expedition of [[Exousia/System and Actors/Volites/Volite\|Volites]] and other operatives sent by [[Countries/Karthokia/Overview of Karthokia\|Karthokia]] to the northern hemisphere. This happened as a response to the unrest created by the [[History/The Ages/The 5th Age/Late 5th Age/Loron Raids\|Loron Raids]], seizing the opportunity to entrench their influence, the specific timing was also influenced by the approaching end of [[History/The Ages/The 5th Age/Late 5th Age/Formation of Vryce - The start of the Vrycian Unification Wars\|Vrycian Unification Wars]] who could become their largest competitors.
-The expedition was headed by [[Characters/Karthokians/From The Academy/Mark Aison\|Mark Aison]]
-![Pasted image 20260214221956.png](/img/user/WIP/Vault/Pasted%20image%2020260214221956.png)

@@ -1,8 +1,0 @@
----
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/the-weapons-of-the-7/the-book-of-beginnings/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-The strongest [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]]. It was the very first [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] to be created through [[Cosmetology/Eternity/Concepts/Zadrite\|Zadrite]] instead of through a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] with a [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]. What it contains remains a mystery, however, it is rumoured to grant glimpses into the ancient actions of [[Guides/Ancient Guides/Apex/The Maker\|The Maker]] himself during the forging of Concepts, which predates even [[History/The Ages/The 1st Age/The Age of Ancients\|The Age of Ancients]]. 
-[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/The Weapons of the 7/The Book of Beginnings\|The Book of Beginnings]] is shrouded in mystery but those who know of it believe that either the [[Guides/Ancient Guides/Gods/An introduction to Gods\|Gods]] or the [[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|Fallen Gods]] are in possession of it.
-![Pasted image 20251005104011.png](/img/user/WIP/Vault/Pasted%20image%2020251005104011.png)
-*Many have been fooled by the radiant exterior of the book, falsely believing it to be holy in nature*

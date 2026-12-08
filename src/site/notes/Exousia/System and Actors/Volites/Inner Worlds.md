@@ -1,9 +1,0 @@
----
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/volites/inner-worlds/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] [[Exousia/System and Actors/Fundamentals/Exousia\|Exousia]] is enforcing your will upon creation. Without a will, without an ego there is no way to [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wield]]. Creating an [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] is crystalizing your will, realizing it in your mind. Once you have made your [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] you know exactly what your goals and desires are and thus what you want to change in the world.
-
-It is the [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] that is the foundation for an unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] as that is you [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] manifested upon the real world. However, creating an [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] carries dangers as it opens you up to contests of pure will. While difficult it is possible to directly attack another [[Exousia/System and Actors/Volites/Volite\|Volites]] [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] with your own. This requires the gap in strength or technique to be rather large.
-
-However, if you lose the battle of wills your own [[Exousia/System and Actors/Volites/Inner Worlds\|Inner World]] will be overwritten by the attacker's rendering it *impossible* to [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wield]] without their permission. This also influences your consciousness greatly as the crystallization of YOUR will is no longer your own. 

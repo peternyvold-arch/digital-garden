@@ -1,5 +1,0 @@
----
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/specific-wields/worldwills-and-manifestations/unique-worldwills/king-s-command/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-The Unique [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] of [[Characters/Lorons/Ancient Lorons/King Adas\|King Adas]]. Within this [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwill]] the Concept of Will is fully unleashed. This results in the subjects having their Will rewritten and dominated, and by extension the dominations of their [[Exousia/System and Actors/Volites/Inner Worlds\|Inner Worlds]] and [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Specific Wields/Worldwills & Manifestations/Worldwills\|Worldwills]], by the [[Exousia/System and Actors/Volites/Volite\|Volite]]

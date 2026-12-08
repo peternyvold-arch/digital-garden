@@ -1,9 +1,0 @@
----
-{"dg-publish":true,"permalink":"/exousia/system-and-actors/wielding-pacts-and-artifacts/artefacts-and-foci/artefacts/","tags":["gardenEntry"],"dg-note-properties":{}}
----
-
-Powerful items rarely created with the formation of a [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] that are inherently tied to their [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] of origin and will have abilities tied to the aspect(s) of the [[Exousia/System and Actors/Fundamentals/Guides\|Guide]]. Crucially, [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefacts]] don't disappear upon the death of their [[Exousia/System and Actors/Volites/Volite\|Volite]] despite that causing the termination of the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Pacts\|Pact]] between the now dead [[Exousia/System and Actors/Volites/Volite\|Volite]] and the [[Exousia/System and Actors/Fundamentals/Guides\|Guide]].
-
-As such, [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefacts]] are key components in establishing longer [[Exousia/System and Actors/Volites/Volite\|Volite]] lineages and they create lasting power imbalances between older and younger [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Wielding\|Wielding]] institutions, families or even countries.
-
-[[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefacts]] are categorised like [[Exousia/System and Actors/Fundamentals/Guides\|Guides]] with their [[Exousia/System and Actors/Fundamentals/Guides\|Guide]] of origin providing the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact's]] raw power and their [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] type depending on their particular use case.
