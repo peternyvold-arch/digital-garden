@@ -1,0 +1,8 @@
+---
+{"dg-publish":true,"permalink":"/guides/sentient-guides/titanic-undead/death-titans/","dg-note-properties":{}}
+---
+
+[[Guides/Sentient Guides/Titanic Undead/Death Titans\|Death Titans]] are often constructed out of either purely bone or with flesh as well. In both cases they are prime examples of undead might and ingenuity, they encompasses the ideals of undead. Relentless and unyielding they will never stop before their duty is complete for it has no fear of death. They have conquered death once and they will do again until their objective is completed. No matter how many centuries or how many battles it takes, they will complete this task. Because if there’s one thing that death is, its inevitable. The bones used to create them are old, petrified bones of [[Characters/Giants/Giants\|Giants]], [[Guides/Sentient Guides/Dragons\|Dragons]], and other enormous creatures assembled in a humanoid shape, they often posses traits such as additional limbs or elongated features.
+![Pasted image 20251106121634.png](/img/user/WIP/Vault/Pasted%20image%2020251106121634.png)
+When made out of flesh they are large hulking behemoths created for the sole purpose of adding more corpses to the walking mass grave that they are. They are almost invincible and attacks from swords and axes simply leave a quickly closing gap. To truly put one down you would need extreme firepower or the ability to take control of it. Often they will avoid adding all the corpses to their own body but instead turn some of them into smaller [[Guides/Non-Sentient Guides/Undead\|Undead]] that hunt for it to cover a larger area.
+![Pasted image 20251106121852.png](/img/user/WIP/Vault/Pasted%20image%2020251106121852.png)
