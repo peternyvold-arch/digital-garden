@@ -1,0 +1,6 @@
+---
+{"dg-publish":true,"permalink":"/guides/sentient-guides/demon-lords/demon-lords-of-vicis/malgarog-demon-lord-of-stories/","tags":["gardenEntry"],"dg-note-properties":{}}
+---
+
+[[Guides/Sentient Guides/Demon Lords/Demon Lords of Vicis/Malgarog, Demon Lord of Stories\|Malgarog]] is a demon lord of stories and chaos. He finds people with interesting personalities and abilities, he chooses them because he knows that they're going to make an impact on history. He wants to write their story and help them on their path. Not much is known about him but periodically information on how to summon him pops up in unexplainable places. When he gets summoned he will look inside the person mind. If he doesn't see a good story he will kill the person by making a noise that only that person can hear that become louder and louder until they're bleeding out their ears and die shortly after. If he does like your story he will help you and write your story down in his infernal book. He's said to predate [[History/The Ages/The 4th Age/The Fall\|the Fall]].
+![Pasted image 20251009192214.png](/img/user/WIP/Vault/Pasted%20image%2020251009192214.png)
