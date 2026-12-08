@@ -1,0 +1,9 @@
+---
+{"dg-publish":true,"permalink":"/faith/worshipping-the-fallen-gods/the-excellence/","dg-note-properties":{}}
+---
+
+A cult following [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele, Goddess of Identity]]. They thrive in the upper echelons of society and are an elitist cult that seeks to define their Identity through thrilling experiences and perfecting their crafts. The member's main goal is to push beyond their limit, to perfect their passions. Whilst innocent at first, this turns into a mad hunt for perfection that easily leads the members deeper and deeper into the abyss of excess and desire.
+
+At first glance [[Faith/Worshipping the Fallen Gods/The Excellence\|The Excellence]] appears to be a high society club were you strive to improve yourself, it's also from that image that the name is derived. They really seem like a group of excellent people improving their passion. But this is only the front of what's really happening, you go deeper into the cult until you are fuelled only by insatiable desire to be the best. Those strong emotions related to desire and identity serve as fuel for [[Guides/Ancient Guides/Gods/Fallen Gods/Carodele, Goddess of Identity\|Carodele's]] plan for changing the [[Exousia/System and Actors/Fundamentals/Collapse Direction\|Collapse Direction]] and slowly but surely fully enslaves your identity to what was previously your passions and ideals.
+![Pasted image 20251112155537.png](/img/user/WIP/Vault/Pasted%20image%2020251112155537.png)
+*A dancer providing [[Faith/Worshipping the Fallen Gods/The Excellence\|The Excellence]] with entertainment during one of their gatherings, she too is a member.*

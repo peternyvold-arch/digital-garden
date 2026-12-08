@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/misc/materials/woods/dusk-maclura/","dg-note-properties":{}}
+---
+
+A more common albeit it still rare category of Maclura. This tree is much more easily identified leading many to speculate if it's actually more common or just easier to find than the [[Misc/Materials/Woods/Solaran Maclura\|Solaran Maclura]]. The reason for this is it's pitch black leaves with blue veins and snow white stem. It's this stem that's wanted for bow and weapon crafting. It has an incredible strength while still being flexible and relatively easy to work with. They almost never snap under high tension and usually returns back to their given forms even after being put under extreme amounts of stress. Some buildings are constructed using this wood leading to seemingly impossible feats of architecture being pulled off. Each of these trees yield only 1 seed in their life time and over the years a large glade of them has been constructed. If this glade was to burn down most of the worlds supply would be lost. 

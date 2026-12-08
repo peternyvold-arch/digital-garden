@@ -1,0 +1,5 @@
+---
+{"dg-publish":true,"permalink":"/misc/illnesses/true-plagues-of-reshaph/true-happiness/","dg-note-properties":{}}
+---
+
+This plague is seen as the most beneficial of all since it brings no pain or other inherent "problems" to ones body. However, your soul is dragged into the service of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] slowly turning you into a [[Guides/Semi-Sentient Guides/Taliran/Demons\|Demon]] or just a mindless pawn. The plague has several benefits that include: Your skin rotting and re-growing at a tremendous pace closing severe wounds in a few minutes, a large tolerance to pain of all sorts and a feeling of being content and completed. The illness was once used as a combat drug for troops or as a last resort for one last desperate stand against an overwhelming opponent. This has however been banned for civilized warfare since it increased the power of [[Guides/Ancient Guides/Gods/Fallen Gods/Reshaph, God of Decay\|Reshaph, God of Decay]] and often resulted in epidemics.

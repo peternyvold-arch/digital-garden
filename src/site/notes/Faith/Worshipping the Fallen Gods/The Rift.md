@@ -1,0 +1,7 @@
+---
+{"dg-publish":true,"permalink":"/faith/worshipping-the-fallen-gods/the-rift/","dg-note-properties":{}}
+---
+
+A terrorist cult almost entirely made up of [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]]. They unite under one purpose to kill their perceived oppressors, [[Cosmetology/Daikaou/Mortal Races/Humans\|Humans]], especially those from [[Countries/Loro/Overview of Loro\|Loro]], and re-establish [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]] as the strongest and most noble race of them all. This change is in their mind coherent with the fate of the [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]]. 
+They operate in the shadows committing acts of terror and recruiting more and more oppressed [[Cosmetology/Daikaou/Mortal Races/Elves\|Elves]] who find happiness in being a part of something greater then themselves. They worship [[Guides/Ancient Guides/Gods/Fallen Gods/Vicis, God of Coherence\|Vicis, God of Coherence]], specifically [[Guides/Ancient Guides/Arch-Demons/Arch-Demons of Vicis/Zaek, Arch-Demon of Fate\|Zaek, Arch-Demon of Fate]] since in their mind they are fated to rise up. Their name comes from the rift they will create in [[Countries/Loro/Overview of Loro\|Loro]] tearing it apart.
+![Pasted image 20251112155836.png](/img/user/WIP/Vault/Pasted%20image%2020251112155836.png)

@@ -1,0 +1,21 @@
+---
+{"dg-publish":true,"permalink":"/misc/who-knows-what/","dg-note-properties":{}}
+---
+
+
+|                                                                 | [[Exousia/Tiers of Wielding/Possessing/Archon\|Archons]]' Fate | Cycles ([[Cosmetology/Prime Nodes\|Prime Nodes]]) | Truth about [[Characters/Lorons/Ancient Lorons/King Adas\|King Adas]] & [[History/The Ages/The 3rd Age/The Conference of Silence\|The Conference of Silence]] |
+| --------------------------------------------------------------- | ------------------------- | ------------------------ | --------------------------------------------------------- |
+| [[Guides/Ancient Guides/Gods/An introduction to Gods\|The Gods]]                           | Yes                       | Yes                      | Yes                                                       |
+| [[Guides/Ancient Guides/Gods/Fallen Gods/An introduction to Fallen Gods\|The Fallen Gods]]             | Yes                       | Yes                      | Yes                                                       |
+| [[Guides/Semi-Sentient Guides/Rilatan/Angels\|Angels]] & [[Characters/Divine Champions/Divine Champions\|Divine Champions]]                               | No                        | No                       | No                                                        |
+| [[Guides/Ancient Guides/Elder Dragons/Arcturus\|Arcturus]] ([[Faith/Worshipping other Guides/The Children of Arcturus\|The Children of Arcturus]])                     | Yes                       | Yes                      | Yes                                                       |
+| [[Guides/Ancient Guides/Prime Undead/The Denier of Ending\|The Denier of Ending]]                                        | Yes                       | Current one - No         | Current one - No                                          |
+| [[Characters/Karthokians/From The Academy/Enron Zircal\|Enron Zircal]] ([[Countries/Karthokia/Points of interest in Karthokia/The Academy\|The Academy]])                              | Yes                       | No                       | No                                                        |
+| [[Characters/Reloans/From the Guild/Viktor Renad\|Viktor Renad]] ([[Countries/Reloa/Reloan Society/Organisations in Reloa/The Guild\|The Guild]])                                | No                        | No                       | No                                                        |
+| [[Characters/Astorans/Etern Rouhta\|Etern Rouhta]] ([[Countries/Loro/Loron Society/Organisations in Loro/The Descendants\|The Descendants]])                          | No                        | No                       | Yes                                                       |
+| [[Characters/Lorons/Ancient Lorons/The 9 Members of Quellith/Zirtum, The Father of Artifice\|Zirtum, The Father of Artifice]] ([[Faith/Worshipping other Guides/The Great Thinker\|The Great Thinker]])      | Yes                       | No                       | Yes                                                       |
+| [[Faith/Worshipping the Gods/The Church of Asriel\|The Church of Asriel]]                                        | Yes                       | Yes                      | Yes                                                       |
+| [[Countries/Vryce/Overview of Vryce\|Vryce's]] Silent Apex                      | No                        | No                       | No                                                        |
+| [[Characters/Kovians/Zadrathi/Kovians/Horace Kovia\|Horace Kovia]] ([[Cosmetology/Daikaou/Mortal Races/Zadrathi\|Zadrathi]] in [[Countries/Kovia/Overview of Kovia\|Kovia]]) | Yes                       | Yes                      | No                                                        |
+| [[Countries/Reloa/Points of interest in Reloa/The Elven Kingdoms\|The Elven Kingdoms]]                                          | Yes                       | No                       | No                                                        |
+| The Public at large                                             | No                        | No                       | No                                                        |
