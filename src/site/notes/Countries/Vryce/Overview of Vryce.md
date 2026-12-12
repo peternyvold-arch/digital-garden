@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/countries/vryce/overview-of-vryce/","dg-note-properties":{}}
 ---
 
-A large coalition of city states. They have based their newfound union on the discovery of an immensely powerful [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]]. One of their main objectives apart from creating a powerful country was to uncover how to use it.
+A large coalition of city states. They have based their newfound union on the discovery of an immensely powerful [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Sigils/Adas' Sigil\|Artefact]]. One of their main objectives apart from creating a powerful country was to uncover how to use it.
 
 While their government structure is still new they're taking an interesting direction in managing [[Exousia/System and Actors/Volites/Volite\|Volites]]. That being the mantra 'No single Will should dominate reality.', which leads to them prioritising Conceptual differences and diversity. This system is being held in place by two bodies:
 
@@ -19,7 +19,7 @@ All of this is to ensure that no single [[Exousia/System and Actors/Fundamentals
 
 **Government**: [[Countries/Vryce/Vrycians Society/Organisations in Vryce/The Council of Kingdoms\|The Council of Kingdoms]], whose will in enforced through The Chamber of Measures and in the worst case The Silent Apex.
 
-**Diplomatic Relationships**: A relatively new major power to emerge previously just a region dominated by war between city states but now the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Artefacts\|Artefact]] has helped unite them. Because of this they are neutral with most other countries since it's only been a few years since they announced themselves as a country. However, they pose a threat to the southern hegemony previously posed by [[Countries/Karthokia/Overview of Karthokia\|Karthokia]].
+**Diplomatic Relationships**: A relatively new major power to emerge previously just a region dominated by war between city states but now the [[Exousia/System and Actors/Wielding, Pacts, and Artifacts/Artefacts & Foci/Sigils/Adas' Sigil\|Artefact]] has helped unite them. Because of this they are neutral with most other countries since it's only been a few years since they announced themselves as a country. However, they pose a threat to the southern hegemony previously posed by [[Countries/Karthokia/Overview of Karthokia\|Karthokia]].
 
 **Geography**: The climate is temperate and the country is therefore dominated by forest and extremely large grasslands, savannah and small deserts. [[Countries/Vryce/Overview of Vryce\|Vryce]] is also filled with caves and tunnels running over all and it seems like there's several rare resources there however there isn't much information about it.
 

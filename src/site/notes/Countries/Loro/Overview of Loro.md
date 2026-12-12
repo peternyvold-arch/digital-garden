@@ -8,7 +8,7 @@ An old country dreaming of glory once the centre of the world now it's a shadow 
 
 **Diplomatic Relationships**: Quite tense with most nations since their uncalled for attack. However, relations are quickly improving as other nations realise that many of the [[History/The Ages/The 5th Age/Late 5th Age/Loron Raids\|Loron Raids]] operated independently, or even directly against, the orders of [[Characters/Lorons/Warrior King Breon Lehon the Third\|King Breon Lehon the Third]].
 
-**Geography**: [[Countries/Loro/Overview of Loro\|Loro]] is made up of almost entirely desert so most of the population lives next to the great rivers cutting [[Countries/Loro/Overview of Loro\|Loro]] up . However, this wasn't always the case. Wood is quite precious as it's only accessible by trading or close to the border so they often live in houses made of sandstone.
+**Geography**: [[Countries/Loro/Overview of Loro\|Loro]] is made up of almost entirely desert so most of the population lives next to sea channels cutting [[Countries/Loro/Overview of Loro\|Loro]] up. The land wasn't always this blasted and desolate, but luckily many of the smaller waterways provide freshwater despite their connection to the sea. The reason for this while generally unknown is the presence of [[Countries/Loro/Points of interest in Loro/The Lifegiver\|The Lifegiver]] in [[Countries/Loro/Points of interest in Loro/Inthri\|Inthri]]. Wood is quite precious as it's only accessible by trading or close to the border so they often live in houses made of sandstone.
 
 **Religion**: [[Faith/Worshipping the Gods/The Holy Pantheon\|The Holy Pantheon]] and [[Faith/Worshipping other Guides/The Children of Arcturus\|The Children of Arcturus]]
 
